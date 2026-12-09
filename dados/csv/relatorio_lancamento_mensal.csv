@@ -1,0 +1,241 @@
+id,fonte_id,slide,quadro,ano,mes,situacao,grupo,rubrica,valor
+1,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,9,realizado,receitas,Rendas de Aplicação,3124.22
+2,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,1,realizado,pessoal_administrativo,Salários,6477.4
+3,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,2,realizado,pessoal_administrativo,Salários,7621.19
+4,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,3,realizado,pessoal_administrativo,Salários,7385.9
+5,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,4,realizado,pessoal_administrativo,Salários,7252.25
+6,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,5,realizado,pessoal_administrativo,Salários,9221.31
+7,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,6,realizado,pessoal_administrativo,Salários,8973.66
+8,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,7,realizado,pessoal_administrativo,Salários,9235.66
+9,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,8,realizado,pessoal_administrativo,Salários,8786.29
+10,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,9,realizado,pessoal_administrativo,Salários,8938.2
+11,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,10,a_realizar,pessoal_administrativo,Salários,8822.14
+12,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,11,a_realizar,pessoal_administrativo,Salários,8822.14
+13,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,12,a_realizar,pessoal_administrativo,Salários,8822.14
+14,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,1,realizado,pessoal_administrativo,Assistência médica,2566.35
+15,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,2,realizado,pessoal_administrativo,Assistência médica,2566.35
+16,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,3,realizado,pessoal_administrativo,Assistência médica,4514.21
+17,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,4,realizado,pessoal_administrativo,Assistência médica,3060.38
+18,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,5,realizado,pessoal_administrativo,Assistência médica,3584.59
+19,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,6,realizado,pessoal_administrativo,Assistência médica,3544.49
+20,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,7,realizado,pessoal_administrativo,Assistência médica,3465.68
+21,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,8,realizado,pessoal_administrativo,Assistência médica,3499.36
+22,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,9,realizado,pessoal_administrativo,Assistência médica,3421.46
+23,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,10,a_realizar,pessoal_administrativo,Assistência médica,3506.02
+24,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,11,a_realizar,pessoal_administrativo,Assistência médica,3506.02
+25,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,12,a_realizar,pessoal_administrativo,Assistência médica,3506.02
+26,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,1,realizado,pessoal_administrativo,Ticket Refeição,3750.0
+27,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,2,realizado,pessoal_administrativo,Ticket Refeição,4000.0
+28,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,3,realizado,pessoal_administrativo,Ticket Refeição,4750.0
+29,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,4,realizado,pessoal_administrativo,Ticket Refeição,4750.0
+30,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,5,realizado,pessoal_administrativo,Ticket Refeição,4750.0
+31,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,6,realizado,pessoal_administrativo,Ticket Refeição,4500.0
+32,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,7,realizado,pessoal_administrativo,Ticket Refeição,4500.0
+33,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,8,realizado,pessoal_administrativo,Ticket Refeição,4500.0
+34,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,9,realizado,pessoal_administrativo,Ticket Refeição,4500.0
+35,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,10,a_realizar,pessoal_administrativo,Ticket Refeição,3600.0
+36,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,11,a_realizar,pessoal_administrativo,Ticket Refeição,3600.0
+37,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,12,a_realizar,pessoal_administrativo,Ticket Refeição,7200.0
+38,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,1,realizado,pessoal_administrativo,Vale transporte,100.0
+39,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,2,realizado,pessoal_administrativo,Vale transporte,633.6
+40,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,3,realizado,pessoal_administrativo,Vale transporte,518.4
+41,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,4,realizado,pessoal_administrativo,Vale transporte,425.0
+42,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,5,realizado,pessoal_administrativo,Vale transporte,496.0
+43,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,6,realizado,pessoal_administrativo,Vale transporte,643.6
+44,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,7,realizado,pessoal_administrativo,Vale transporte,604.8
+45,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,8,realizado,pessoal_administrativo,Vale transporte,586.0
+46,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,9,realizado,pessoal_administrativo,Vale transporte,567.2
+47,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,10,a_realizar,pessoal_administrativo,Vale transporte,546.0
+48,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,11,a_realizar,pessoal_administrativo,Vale transporte,546.0
+49,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,12,a_realizar,pessoal_administrativo,Vale transporte,546.0
+50,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,11,a_realizar,pessoal_administrativo,13º Salário,5000.0
+51,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,12,a_realizar,pessoal_administrativo,13º Salário,4000.0
+52,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,1,realizado,pessoal_administrativo,Férias,1147.89
+53,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,2,realizado,pessoal_administrativo,Férias,2117.81
+54,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,3,realizado,pessoal_administrativo,Férias,1151.93
+55,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,8,realizado,pessoal_administrativo,Férias,5880.06
+56,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,10,a_realizar,pessoal_administrativo,Férias,2244.6
+57,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,1,realizado,encargos,INSS,3999.61
+58,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,2,realizado,encargos,INSS,3489.61
+59,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,3,realizado,encargos,INSS,3515.7
+60,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,4,realizado,encargos,INSS,3535.16
+61,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,5,realizado,encargos,INSS,3915.51
+62,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,6,realizado,encargos,INSS,4161.08
+63,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,7,realizado,encargos,INSS,4928.18
+64,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,8,realizado,encargos,INSS,4710.48
+65,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,9,realizado,encargos,INSS,3851.08
+66,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,10,a_realizar,encargos,INSS,3999.61
+67,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,11,a_realizar,encargos,INSS,3999.61
+68,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,12,a_realizar,encargos,INSS,7999.28
+69,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,1,realizado,encargos,PIS,104.79
+70,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,2,realizado,encargos,PIS,99.21
+71,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,3,realizado,encargos,PIS,99.61
+72,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,4,realizado,encargos,PIS,100.37
+73,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,5,realizado,encargos,PIS,105.97
+74,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,6,realizado,encargos,PIS,102.4
+75,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,7,realizado,encargos,PIS,104.4
+76,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,8,realizado,encargos,PIS,100.4
+77,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,9,realizado,encargos,PIS,102.4
+78,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,10,a_realizar,encargos,PIS,104.79
+79,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,11,a_realizar,encargos,PIS,104.79
+80,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,12,a_realizar,encargos,PIS,210.16
+81,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,1,realizado,encargos,FGTS,1224.98
+82,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,2,realizado,encargos,FGTS,793.67
+83,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,3,realizado,encargos,FGTS,796.88
+84,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,4,realizado,encargos,FGTS,803.02
+85,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,5,realizado,encargos,FGTS,847.77
+86,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,6,realizado,encargos,FGTS,819.25
+87,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,7,realizado,encargos,FGTS,835.25
+88,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,8,realizado,encargos,FGTS,803.25
+89,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,9,realizado,encargos,FGTS,819.25
+90,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,10,a_realizar,encargos,FGTS,1224.0
+91,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,11,a_realizar,encargos,FGTS,1224.0
+92,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,12,a_realizar,encargos,FGTS,1224.0
+93,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,1,realizado,coordenacao,Remuneração,6625.53
+94,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,2,realizado,coordenacao,Remuneração,6625.53
+95,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,3,realizado,coordenacao,Remuneração,6625.53
+96,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,4,realizado,coordenacao,Remuneração,6625.53
+97,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,5,realizado,coordenacao,Remuneração,6625.53
+98,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,6,realizado,coordenacao,Remuneração,6625.53
+99,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,7,realizado,coordenacao,Remuneração,6625.53
+100,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,8,realizado,coordenacao,Remuneração,6625.53
+101,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,9,realizado,coordenacao,Remuneração,6625.53
+102,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,10,a_realizar,coordenacao,Remuneração,6625.53
+103,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,11,a_realizar,coordenacao,Remuneração,6625.53
+104,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,12,a_realizar,coordenacao,Remuneração,6625.53
+105,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,1,realizado,coordenacao,Estudos jurisprudenciais,1000.0
+106,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,2,realizado,coordenacao,Estudos jurisprudenciais,1000.0
+107,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,3,realizado,coordenacao,Estudos jurisprudenciais,1000.0
+108,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,4,realizado,coordenacao,Estudos jurisprudenciais,1000.0
+109,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,5,realizado,coordenacao,Estudos jurisprudenciais,1000.0
+110,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,6,realizado,coordenacao,Estudos jurisprudenciais,1000.0
+111,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,7,realizado,coordenacao,Estudos jurisprudenciais,1000.0
+112,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,8,realizado,coordenacao,Estudos jurisprudenciais,1000.0
+113,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,9,realizado,coordenacao,Estudos jurisprudenciais,1000.0
+114,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,10,a_realizar,coordenacao,Estudos jurisprudenciais,1000.0
+115,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,11,a_realizar,coordenacao,Estudos jurisprudenciais,1000.0
+116,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,12,a_realizar,coordenacao,Estudos jurisprudenciais,1000.0
+117,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,1,realizado,custos_diretos,Zoom,830.1
+118,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,2,realizado,custos_diretos,Zoom,830.8
+119,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,3,realizado,custos_diretos,Zoom,808.59
+120,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,4,realizado,custos_diretos,Zoom,799.66
+121,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,5,realizado,custos_diretos,Zoom,815.12
+122,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,6,realizado,custos_diretos,Zoom,777.92
+123,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,7,realizado,custos_diretos,Zoom,787.01
+124,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,8,realizado,custos_diretos,Zoom,804.87
+125,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,9,realizado,custos_diretos,Zoom,797.09
+126,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,10,a_realizar,custos_diretos,Zoom,1655.0
+127,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,11,a_realizar,custos_diretos,Zoom,1655.0
+128,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,12,a_realizar,custos_diretos,Zoom,1655.0
+129,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,1,realizado,custos_diretos,Marketing,69.9
+130,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,2,realizado,custos_diretos,Marketing,2012.49
+131,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,3,realizado,custos_diretos,Marketing,15879.28
+132,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,4,realizado,custos_diretos,Marketing,15064.06
+133,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,5,realizado,custos_diretos,Marketing,9768.07
+134,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,6,realizado,custos_diretos,Marketing,1610.19
+135,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,7,realizado,custos_diretos,Marketing,724.51
+136,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,8,realizado,custos_diretos,Marketing,544.25
+137,REL_3TRI_2026,2,EDA 2026 - GERAL,2026,9,realizado,custos_diretos,Marketing,535.13
+138,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,1,realizado,ocupacao,Condomínio,5208.1
+139,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,2,realizado,ocupacao,Condomínio,5208.1
+140,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,3,realizado,ocupacao,Condomínio,5208.1
+141,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,4,realizado,ocupacao,Condomínio,5208.1
+142,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,5,realizado,ocupacao,Condomínio,5208.1
+143,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,6,realizado,ocupacao,Condomínio,5208.1
+144,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,7,realizado,ocupacao,Condomínio,5208.1
+145,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,8,realizado,ocupacao,Condomínio,5208.1
+146,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,9,realizado,ocupacao,Condomínio,5208.1
+147,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,10,a_realizar,ocupacao,Condomínio,5601.0
+148,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,11,a_realizar,ocupacao,Condomínio,5601.0
+149,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,12,a_realizar,ocupacao,Condomínio,5601.0
+150,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,1,realizado,ocupacao,Gastos com energia elétrica,786.37
+151,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,2,realizado,ocupacao,Gastos com energia elétrica,803.17
+152,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,3,realizado,ocupacao,Gastos com energia elétrica,906.65
+153,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,4,realizado,ocupacao,Gastos com energia elétrica,993.85
+154,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,5,realizado,ocupacao,Gastos com energia elétrica,833.38
+155,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,6,realizado,ocupacao,Gastos com energia elétrica,788.96
+156,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,7,realizado,ocupacao,Gastos com energia elétrica,770.28
+157,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,8,realizado,ocupacao,Gastos com energia elétrica,983.25
+158,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,9,realizado,ocupacao,Gastos com energia elétrica,949.26
+159,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,10,a_realizar,ocupacao,Gastos com energia elétrica,936.06
+160,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,11,a_realizar,ocupacao,Gastos com energia elétrica,936.06
+161,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,12,a_realizar,ocupacao,Gastos com energia elétrica,936.06
+162,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,2,realizado,ocupacao,Gastos Taxa de Lixo,4836.0
+163,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,2,realizado,ocupacao,Taxa de Incêndio,1553.76
+164,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,9,realizado,ocupacao,Instalações,608.48
+165,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,1,realizado,comunicacao,Gastos com telefonia fixa,89.99
+166,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,2,realizado,comunicacao,Gastos com telefonia fixa,56.52
+167,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,3,realizado,comunicacao,Gastos com telefonia fixa,56.52
+168,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,4,realizado,comunicacao,Gastos com telefonia fixa,57.88
+169,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,5,realizado,comunicacao,Gastos com telefonia fixa,56.52
+170,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,6,realizado,comunicacao,Gastos com telefonia fixa,56.52
+171,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,9,realizado,comunicacao,Gastos com telefonia fixa,113.04
+172,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,10,a_realizar,comunicacao,Gastos com telefonia fixa,80.0
+173,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,11,a_realizar,comunicacao,Gastos com telefonia fixa,80.0
+174,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,12,a_realizar,comunicacao,Gastos com telefonia fixa,80.0
+175,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,1,realizado,servicos,Internet,529.5
+176,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,2,realizado,servicos,Internet,529.5
+177,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,3,realizado,servicos,Internet,529.5
+178,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,4,realizado,servicos,Internet,529.5
+179,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,5,realizado,servicos,Internet,529.5
+180,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,6,realizado,servicos,Internet,529.5
+181,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,7,realizado,servicos,Internet,641.5
+182,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,8,realizado,servicos,Internet,529.5
+183,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,9,realizado,servicos,Internet,544.11
+184,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,10,a_realizar,servicos,Internet,529.5
+185,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,11,a_realizar,servicos,Internet,529.5
+186,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,12,a_realizar,servicos,Internet,529.5
+187,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,1,realizado,servicos,Gestão de vídeos (Hospedagem e streaming de vídeo),367.0
+188,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,3,realizado,servicos,Gestão de vídeos (Hospedagem e streaming de vídeo),367.0
+189,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,4,realizado,servicos,Gestão de vídeos (Hospedagem e streaming de vídeo),367.0
+190,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,5,realizado,servicos,Gestão de vídeos (Hospedagem e streaming de vídeo),367.0
+191,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,6,realizado,servicos,Gestão de vídeos (Hospedagem e streaming de vídeo),367.0
+192,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,7,realizado,servicos,Gestão de vídeos (Hospedagem e streaming de vídeo),367.0
+193,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,8,realizado,servicos,Gestão de vídeos (Hospedagem e streaming de vídeo),367.0
+194,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,9,realizado,servicos,Gestão de vídeos (Hospedagem e streaming de vídeo),367.0
+195,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,10,a_realizar,servicos,Gestão de vídeos (Hospedagem e streaming de vídeo),367.0
+196,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,11,a_realizar,servicos,Gestão de vídeos (Hospedagem e streaming de vídeo),367.0
+197,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,12,a_realizar,servicos,Gestão de vídeos (Hospedagem e streaming de vídeo),367.0
+198,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,1,realizado,servicos,"Suporte, Gerenciamento e Consultoria Técnica",744.45
+199,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,2,realizado,servicos,"Suporte, Gerenciamento e Consultoria Técnica",744.45
+200,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,3,realizado,servicos,"Suporte, Gerenciamento e Consultoria Técnica",744.45
+201,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,4,realizado,servicos,"Suporte, Gerenciamento e Consultoria Técnica",744.45
+202,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,6,realizado,servicos,"Suporte, Gerenciamento e Consultoria Técnica",1180.95
+203,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,7,realizado,servicos,"Suporte, Gerenciamento e Consultoria Técnica",991.8
+204,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,8,realizado,servicos,"Suporte, Gerenciamento e Consultoria Técnica",991.8
+205,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,10,a_realizar,servicos,"Suporte, Gerenciamento e Consultoria Técnica",744.45
+206,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,11,a_realizar,servicos,"Suporte, Gerenciamento e Consultoria Técnica",744.45
+207,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,12,a_realizar,servicos,"Suporte, Gerenciamento e Consultoria Técnica",744.45
+208,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,4,realizado,servicos,Aluguel do Tutor,897.0
+209,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,5,realizado,servicos,Aluguel do Tutor,1013.74
+210,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,6,realizado,servicos,Aluguel do Tutor,1013.74
+211,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,7,realizado,servicos,Aluguel do Tutor,1067.62
+212,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,8,realizado,servicos,Aluguel do Tutor,1112.52
+213,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,9,realizado,servicos,Aluguel do Tutor,1143.95
+214,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,1,realizado,servicos,Manutenção de Equipamentos,715.0
+215,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,2,realizado,servicos,Manutenção de Equipamentos,715.0
+216,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,3,realizado,servicos,Manutenção de Equipamentos,715.0
+217,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,4,realizado,servicos,Manutenção de Equipamentos,715.0
+218,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,5,realizado,servicos,Manutenção de Equipamentos,715.0
+219,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,6,realizado,servicos,Manutenção de Equipamentos,715.0
+220,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,7,realizado,servicos,Manutenção de Equipamentos,715.0
+221,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,8,realizado,servicos,Manutenção de Equipamentos,715.0
+222,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,9,realizado,servicos,Manutenção de Equipamentos,715.0
+223,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,10,a_realizar,servicos,Manutenção de Equipamentos,715.0
+224,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,11,a_realizar,servicos,Manutenção de Equipamentos,715.0
+225,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,12,a_realizar,servicos,Manutenção de Equipamentos,715.0
+226,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,4,realizado,servicos,Extintores,480.0
+227,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,10,a_realizar,gastos_gerais,Material de Escritório,100.0
+228,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,12,a_realizar,gastos_gerais,Material de Escritório,200.0
+229,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,2,realizado,gastos_gerais,Material de Limpeza/copa,500.31
+230,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,4,realizado,gastos_gerais,Material de Limpeza/copa,215.75
+231,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,5,realizado,gastos_gerais,Material de Limpeza/copa,187.05
+232,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,6,realizado,gastos_gerais,Material de Limpeza/copa,120.47
+233,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,7,realizado,gastos_gerais,Material de Limpeza/copa,593.17
+234,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,8,realizado,gastos_gerais,Material de Limpeza/copa,79.45
+235,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,9,realizado,gastos_gerais,Material de Limpeza/copa,547.03
+236,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,10,a_realizar,gastos_gerais,Material de Limpeza/copa,500.0
+237,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,12,a_realizar,gastos_gerais,Material de Limpeza/copa,500.0
+238,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,10,a_realizar,instalacoes,Benfeitorias / Aquisição de bens Móveis e Equip.,968.0
+239,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,11,a_realizar,instalacoes,Benfeitorias / Aquisição de bens Móveis e Equip.,968.0
+240,REL_3TRI_2026,3,EDA 2026 - GERAL,2026,12,a_realizar,instalacoes,Benfeitorias / Aquisição de bens Móveis e Equip.,968.0

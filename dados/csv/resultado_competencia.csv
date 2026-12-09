@@ -1,0 +1,9 @@
+periodo,tipo,receita_venda_turma,administrativo,coordenacao,custos_diretos,custo_total,resultado,fonte_id,nota
+2022,realizado,323448.24,226463.63,70350.0,58160.4,354974.03,-31525.79,DERIVADO,receita: matricula; custos: planilha_eda_anual EDA_XLSX
+2023,realizado,300003.21,258371.1,69600.0,52118.85,380089.95,-80086.74,DERIVADO,receita: matricula; custos: planilha_eda_anual EDA_XLSX
+2024,realizado,246238.22,250655.73,50200.0,62672.83,363528.56,-117290.34,DERIVADO,receita: matricula; custos: planilha_eda_anual EDA_XLSX
+2025,realizado,486382.89,266291.31,71629.77,127798.45,465719.53,20663.36,DERIVADO,receita: matricula; custos: planilha_eda_anual EDA_XLSX
+2026,realizado,225741.57,288113.62,91506.36,96956.14,476576.12,-250834.55,DERIVADO,receita: matricula; custos: planilha_eda_anual EDA_XLSX
+2027_corte_88mil,projecao,486382.89,200113.62,91506.36,127798.45,419418.43,66964.46,DERIVADO,venda e diretos de 2025; adm + coord de 2026 menos corte de R$ 88.000
+2027_carga_horaria,projecao,486382.89,205673.62,91506.36,127798.45,424978.43,61404.46,DERIVADO,"venda e diretos de 2025; adm + coord de 2026 menos economia docente de R$ 82.440 (612 h a R$ 370 para 360 h a R$ 400); alternativa ao corte de 88 mil, não somada"
+2027_carga_horaria_leitura_orientada,projecao,486382.89,198473.62,91506.36,127798.45,417778.43,68604.46,DERIVADO,"cenário de carga horária mais R$ 7.200 da leitura orientada (36 h a R$ 200/h, valor-hora hipotético)"

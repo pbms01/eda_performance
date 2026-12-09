@@ -1,0 +1,714 @@
+{
+ "_origem": "Claude Sheet https://claude.ai/artifact/UTDd7MhB1cWwyarXrvuiew, revisão 8, lida em 2026-12-09 pelo conector Claude Docs. A aba Docentes (A1:I24) é SUMIF da aba Disciplinas por docente e não foi copiada: é reconstruível pela tabela carga_horaria_disciplina.",
+ "Disciplinas": {
+  "1": [
+   "Hora-aula atual (R$)",
+   370.0
+  ],
+  "2": [
+   "Carga mínima da pós lato sensu (h)",
+   360.0
+  ],
+  "3": [
+   "Orçamento atual da turma (R$)",
+   {
+    "formula": "=B1*C41",
+    "value": 226440.0
+   }
+  ],
+  "4": [
+   "Carga horária proposta, ao vivo + leitura orientada (h)",
+   {
+    "formula": "=D41+'Leitura orientada'!B4",
+    "value": 360.0
+   }
+  ],
+  "5": [
+   "Nova hora-aula (R$)",
+   400.0
+  ],
+  "6": [
+   "Folga sobre o mínimo da pós (h)",
+   {
+    "formula": "=B4-B2",
+    "value": 0.0
+   }
+  ],
+  "7": [
+   "Novo orçamento da turma, ao vivo + leitura orientada (R$)",
+   {
+    "formula": "=B5*D41+'Leitura orientada'!B11",
+    "value": 136800.0
+   }
+  ],
+  "8": [
+   "Economia sobre o orçamento atual (R$)",
+   {
+    "formula": "=B3-B7",
+    "value": 89640.0
+   }
+  ],
+  "9": [
+   "Economia (%)",
+   {
+    "formula": "=B8/B3",
+    "value": 0.3958664546899841
+   }
+  ],
+  "12": [
+   "Disciplina",
+   "Docente",
+   "C/H atual",
+   "C/H proposta",
+   "Variação C/H",
+   "Aulas atuais",
+   "Aulas propostas",
+   "Diretriz"
+  ],
+  "13": [
+   "Direito Constitucional",
+   "Bruno Pinheiro",
+   {
+    "formula": "=F13*3",
+    "value": 48.0
+   },
+   {
+    "formula": "=G13*3",
+    "value": 18.0
+   },
+   {
+    "formula": "=D13/C13-1",
+    "value": -0.625
+   },
+   16.0,
+   6.0,
+   "Proporcional"
+  ],
+  "14": [
+   "Direito Administrativo",
+   "Luiz Oliveira",
+   {
+    "formula": "=F14*3",
+    "value": 48.0
+   },
+   {
+    "formula": "=G14*3",
+    "value": 18.0
+   },
+   {
+    "formula": "=D14/C14-1",
+    "value": -0.625
+   },
+   16.0,
+   6.0,
+   "Proporcional"
+  ],
+  "15": [
+   "Direito Tributário",
+   "Irapuã Beltrão",
+   {
+    "formula": "=F15*3",
+    "value": 24.0
+   },
+   {
+    "formula": "=G15*3",
+    "value": 9.0
+   },
+   {
+    "formula": "=D15/C15-1",
+    "value": -0.625
+   },
+   8.0,
+   3.0,
+   "Proporcional"
+  ],
+  "16": [
+   "Direito Financeiro",
+   "Irapuã Beltrão",
+   {
+    "formula": "=F16*3",
+    "value": 12.0
+   },
+   {
+    "formula": "=G16*3",
+    "value": 6.0
+   },
+   {
+    "formula": "=D16/C16-1",
+    "value": -0.5
+   },
+   4.0,
+   2.0,
+   "Proporcional"
+  ],
+  "17": [
+   "Direito Penal - Parte Geral",
+   "Cláudia Barros Portocarrero",
+   {
+    "formula": "=F17*3",
+    "value": 39.0
+   },
+   {
+    "formula": "=G17*3",
+    "value": 42.0
+   },
+   {
+    "formula": "=D17/C17-1",
+    "value": 0.07692307692307687
+   },
+   13.0,
+   14.0,
+   "Mais horas"
+  ],
+  "18": [
+   "Direito Penal - Parte Especial",
+   "Ricardo Martins",
+   {
+    "formula": "=F18*3",
+    "value": 30.0
+   },
+   {
+    "formula": "=G18*3",
+    "value": 12.0
+   },
+   {
+    "formula": "=D18/C18-1",
+    "value": -0.6
+   },
+   10.0,
+   4.0,
+   "Proporcional"
+  ],
+  "19": [
+   "Direito Penal - Legislação Especial",
+   "José Maria Panoeiro",
+   {
+    "formula": "=F19*3",
+    "value": 21.0
+   },
+   {
+    "formula": "=G19*3",
+    "value": 9.0
+   },
+   {
+    "formula": "=D19/C19-1",
+    "value": -0.5714285714285714
+   },
+   7.0,
+   3.0,
+   "Proporcional"
+  ],
+  "20": [
+   "Infância e Juventude - Infracional",
+   "Carina Flaks",
+   {
+    "formula": "=F20*3",
+    "value": 6.0
+   },
+   {
+    "formula": "=G20*3",
+    "value": 9.0
+   },
+   {
+    "formula": "=D20/C20-1",
+    "value": 0.5
+   },
+   2.0,
+   3.0,
+   "Mais horas"
+  ],
+  "21": [
+   "Infância e Juventude - Não infracional",
+   "Carina Flaks",
+   {
+    "formula": "=F21*3",
+    "value": 6.0
+   },
+   {
+    "formula": "=G21*3",
+    "value": 6.0
+   },
+   {
+    "formula": "=D21/C21-1",
+    "value": 0.0
+   },
+   2.0,
+   2.0,
+   "Mais horas"
+  ],
+  "22": [
+   "Direito Civil - Parte Geral",
+   "Fabrício Carvalho",
+   {
+    "formula": "=F22*3",
+    "value": 27.0
+   },
+   {
+    "formula": "=G22*3",
+    "value": 12.0
+   },
+   {
+    "formula": "=D22/C22-1",
+    "value": -0.5555555555555556
+   },
+   9.0,
+   4.0,
+   "Proporcional"
+  ],
+  "23": [
+   "Direito Civil - Obrigações",
+   "Fabrício Carvalho",
+   {
+    "formula": "=F23*3",
+    "value": 15.0
+   },
+   {
+    "formula": "=G23*3",
+    "value": 6.0
+   },
+   {
+    "formula": "=D23/C23-1",
+    "value": -0.6
+   },
+   5.0,
+   2.0,
+   "Proporcional"
+  ],
+  "24": [
+   "Direito Civil - Contratos",
+   "Fabrício Carvalho",
+   {
+    "formula": "=F24*3",
+    "value": 15.0
+   },
+   {
+    "formula": "=G24*3",
+    "value": 6.0
+   },
+   {
+    "formula": "=D24/C24-1",
+    "value": -0.6
+   },
+   5.0,
+   2.0,
+   "Proporcional"
+  ],
+  "25": [
+   "Direito Civil - Reais",
+   "Sandro Gaspar",
+   {
+    "formula": "=F25*3",
+    "value": 18.0
+   },
+   {
+    "formula": "=G25*3",
+    "value": 9.0
+   },
+   {
+    "formula": "=D25/C25-1",
+    "value": -0.5
+   },
+   6.0,
+   3.0,
+   "Proporcional"
+  ],
+  "26": [
+   "Direito Civil - Família",
+   "João Moutinho",
+   {
+    "formula": "=F26*3",
+    "value": 21.0
+   },
+   {
+    "formula": "=G26*3",
+    "value": 9.0
+   },
+   {
+    "formula": "=D26/C26-1",
+    "value": -0.5714285714285714
+   },
+   7.0,
+   3.0,
+   "Menos horas"
+  ],
+  "27": [
+   "Direito Civil - Sucessões",
+   "Sandro Gaspar",
+   {
+    "formula": "=F27*3",
+    "value": 21.0
+   },
+   {
+    "formula": "=G27*3",
+    "value": 9.0
+   },
+   {
+    "formula": "=D27/C27-1",
+    "value": -0.5714285714285714
+   },
+   7.0,
+   3.0,
+   "Proporcional"
+  ],
+  "28": [
+   "Responsabilidade Civil",
+   "Rafael Mendonça",
+   {
+    "formula": "=F28*3",
+    "value": 9.0
+   },
+   {
+    "formula": "=G28*3",
+    "value": 6.0
+   },
+   {
+    "formula": "=D28/C28-1",
+    "value": -0.33333333333333337
+   },
+   3.0,
+   2.0,
+   "Proporcional"
+  ],
+  "29": [
+   "Direito do Consumidor",
+   "Renato Porto",
+   {
+    "formula": "=F29*3",
+    "value": 9.0
+   },
+   {
+    "formula": "=G29*3",
+    "value": 6.0
+   },
+   {
+    "formula": "=D29/C29-1",
+    "value": -0.33333333333333337
+   },
+   3.0,
+   2.0,
+   "Proporcional"
+  ],
+  "30": [
+   "Direito Eleitoral",
+   "Gustavo Leme",
+   {
+    "formula": "=F30*3",
+    "value": 18.0
+   },
+   {
+    "formula": "=G30*3",
+    "value": 9.0
+   },
+   {
+    "formula": "=D30/C30-1",
+    "value": -0.5
+   },
+   6.0,
+   3.0,
+   "Proporcional"
+  ],
+  "31": [
+   "Direito Processual Penal",
+   "Elisa Pittaro",
+   {
+    "formula": "=F31*3",
+    "value": 60.0
+   },
+   {
+    "formula": "=G31*3",
+    "value": 24.0
+   },
+   {
+    "formula": "=D31/C31-1",
+    "value": -0.6
+   },
+   20.0,
+   8.0,
+   "Menos horas"
+  ],
+  "32": [
+   "Tutela Coletiva",
+   "Marcela Amaral",
+   {
+    "formula": "=F32*3",
+    "value": 15.0
+   },
+   {
+    "formula": "=G32*3",
+    "value": 9.0
+   },
+   {
+    "formula": "=D32/C32-1",
+    "value": -0.4
+   },
+   5.0,
+   3.0,
+   "Proporcional"
+  ],
+  "33": [
+   "Improbidade Administrativa",
+   "Valter Shuenquener",
+   {
+    "formula": "=F33*3",
+    "value": 6.0
+   },
+   {
+    "formula": "=G33*3",
+    "value": 3.0
+   },
+   {
+    "formula": "=D33/C33-1",
+    "value": -0.5
+   },
+   2.0,
+   1.0,
+   "Proporcional"
+  ],
+  "34": [
+   "Princípios Institucionais do MP",
+   "Cláudio Tenório",
+   {
+    "formula": "=F34*3",
+    "value": 24.0
+   },
+   {
+    "formula": "=G34*3",
+    "value": 9.0
+   },
+   {
+    "formula": "=D34/C34-1",
+    "value": -0.625
+   },
+   8.0,
+   3.0,
+   "Proporcional"
+  ],
+  "35": [
+   "Direito Ambiental",
+   "Renata Chamma",
+   {
+    "formula": "=F35*3",
+    "value": 9.0
+   },
+   {
+    "formula": "=G35*3",
+    "value": 6.0
+   },
+   {
+    "formula": "=D35/C35-1",
+    "value": -0.33333333333333337
+   },
+   3.0,
+   2.0,
+   "Proporcional"
+  ],
+  "36": [
+   "Direito Empresarial",
+   "Cláudio Calo",
+   {
+    "formula": "=F36*3",
+    "value": 39.0
+   },
+   {
+    "formula": "=G36*3",
+    "value": 15.0
+   },
+   {
+    "formula": "=D36/C36-1",
+    "value": -0.6153846153846154
+   },
+   13.0,
+   5.0,
+   "Proporcional"
+  ],
+  "37": [
+   "Processual Civil - Parte Geral",
+   "Sylvia Drummond",
+   {
+    "formula": "=F37*3",
+    "value": 21.0
+   },
+   {
+    "formula": "=G37*3",
+    "value": 24.0
+   },
+   {
+    "formula": "=D37/C37-1",
+    "value": 0.1428571428571428
+   },
+   7.0,
+   8.0,
+   "Mais horas"
+  ],
+  "38": [
+   "Processual Civil - Processo de Conhecimento",
+   "José Antônio Ocampo",
+   {
+    "formula": "=F38*3",
+    "value": 15.0
+   },
+   {
+    "formula": "=G38*3",
+    "value": 9.0
+   },
+   {
+    "formula": "=D38/C38-1",
+    "value": -0.4
+   },
+   5.0,
+   3.0,
+   "Proporcional"
+  ],
+  "39": [
+   "Processual Civil - Tutelas, Execução e Proc. Especiais",
+   "Guilherme Hartmann",
+   {
+    "formula": "=F39*3",
+    "value": 21.0
+   },
+   {
+    "formula": "=G39*3",
+    "value": 9.0
+   },
+   {
+    "formula": "=D39/C39-1",
+    "value": -0.5714285714285714
+   },
+   7.0,
+   3.0,
+   "Proporcional"
+  ],
+  "40": [
+   "Processual Civil - Recursos",
+   "Sylvia Drummond",
+   {
+    "formula": "=F40*3",
+    "value": 15.0
+   },
+   {
+    "formula": "=G40*3",
+    "value": 15.0
+   },
+   {
+    "formula": "=D40/C40-1",
+    "value": 0.0
+   },
+   5.0,
+   5.0,
+   "Mais horas"
+  ],
+  "41": [
+   "Total",
+   null,
+   {
+    "formula": "=SUM(C13:C40)",
+    "value": 612.0
+   },
+   {
+    "formula": "=SUM(D13:D40)",
+    "value": 324.0
+   },
+   {
+    "formula": "=D41/C41-1",
+    "value": -0.47058823529411764
+   },
+   {
+    "formula": "=SUM(F13:F40)",
+    "value": 204.0
+   },
+   {
+    "formula": "=SUM(G13:G40)",
+    "value": 108.0
+   },
+   null
+  ]
+ },
+ "Leitura orientada": {
+  "1": [
+   "Cenário: parte das 360 h cumprida com leitura orientada",
+   null
+  ],
+  "3": [
+   "Carga mínima da pós lato sensu (h)",
+   {
+    "formula": "=Disciplinas!B2",
+    "value": 360.0
+   }
+  ],
+  "4": [
+   "Horas de leitura orientada (h, múltiplo de 3)",
+   36.0
+  ],
+  "5": [
+   "Valor-hora da orientação (R$, hipótese a ajustar)",
+   200.0
+  ],
+  "6": [
+   "Hora-aula ao vivo (R$)",
+   {
+    "formula": "=Disciplinas!B5",
+    "value": 400.0
+   }
+  ],
+  "8": [
+   "Carga ao vivo necessária (h)",
+   {
+    "formula": "=B3-B4",
+    "value": 324.0
+   }
+  ],
+  "9": [
+   "Aulas ao vivo cortadas da grade de 360 h (aplicado na aba Disciplinas)",
+   {
+    "formula": "=B4/3",
+    "value": 12.0
+   }
+  ],
+  "10": [
+   "Custo das aulas ao vivo (R$)",
+   {
+    "formula": "=B8*B6",
+    "value": 129600.0
+   }
+  ],
+  "11": [
+   "Custo da leitura orientada (R$)",
+   {
+    "formula": "=B4*B5",
+    "value": 7200.0
+   }
+  ],
+  "12": [
+   "Orçamento do cenário (R$)",
+   {
+    "formula": "=B10+B11",
+    "value": 136800.0
+   }
+  ],
+  "13": [
+   "Orçamento com as 360 h ao vivo (R$)",
+   {
+    "formula": "=B3*B6",
+    "value": 144000.0
+   }
+  ],
+  "14": [
+   "Economia do cenário (R$)",
+   {
+    "formula": "=B13-B12",
+    "value": 7200.0
+   }
+  ],
+  "15": [
+   "Economia (%)",
+   {
+    "formula": "=B14/B13",
+    "value": 0.05
+   }
+  ],
+  "17": [
+   "Cenário aplicado em 09/12/2026: 12 aulas cortadas na coluna Aulas propostas da aba Disciplinas (2 em Constitucional, 2 em Administrativo e 1 em Tributário, Penal Parte Especial, Legislação Especial, Civil Parte Geral, Sucessões, Princípios Institucionais do MP, Empresarial e Tutelas/Execução). A atividade precisa constar do projeto pedagógico da faculdade parceira, com docente responsável, produção do aluno corrigida e devolvida, e registro no histórico. O custo da orientação não está distribuído por docente na aba Docentes.",
+   null
+  ]
+ }
+}
