@@ -1,0 +1,23 @@
+fonte_id,localizacao,descricao,valor,formula_original
+SHEET_CH,Disciplinas!B1,Hora-aula atual (R$),370.0,
+SHEET_CH,Disciplinas!B2,Carga mínima da pós lato sensu (h),360.0,
+SHEET_CH,Disciplinas!B3,Orçamento atual da turma (R$),226440.0,=B1*C41
+SHEET_CH,Disciplinas!B4,"Carga horária proposta, ao vivo + leitura orientada (h)",360.0,=D41+'Leitura orientada'!B4
+SHEET_CH,Disciplinas!B5,Nova hora-aula (R$),400.0,
+SHEET_CH,Disciplinas!B6,Folga sobre o mínimo da pós (h),0.0,=B4-B2
+SHEET_CH,Disciplinas!B7,"Novo orçamento da turma, ao vivo + leitura orientada (R$)",136800.0,=B5*D41+'Leitura orientada'!B11
+SHEET_CH,Disciplinas!B8,Economia sobre o orçamento atual (R$),89640.0,=B3-B7
+SHEET_CH,Disciplinas!B9,Economia (%),0.3958664546899841,=B8/B3
+SHEET_CH,Leitura orientada!B3,Carga mínima da pós lato sensu (h),360.0,=Disciplinas!B2
+SHEET_CH,Leitura orientada!B4,"Horas de leitura orientada (h, múltiplo de 3)",36.0,
+SHEET_CH,Leitura orientada!B5,"Valor-hora da orientação (R$, hipótese a ajustar)",200.0,
+SHEET_CH,Leitura orientada!B6,Hora-aula ao vivo (R$),400.0,=Disciplinas!B5
+SHEET_CH,Leitura orientada!B8,Carga ao vivo necessária (h),324.0,=B3-B4
+SHEET_CH,Leitura orientada!B9,Aulas ao vivo cortadas da grade de 360 h (aplicado na aba Disciplinas),12.0,=B4/3
+SHEET_CH,Leitura orientada!B10,Custo das aulas ao vivo (R$),129600.0,=B8*B6
+SHEET_CH,Leitura orientada!B11,Custo da leitura orientada (R$),7200.0,=B4*B5
+SHEET_CH,Leitura orientada!B12,Orçamento do cenário (R$),136800.0,=B10+B11
+SHEET_CH,Leitura orientada!B13,Orçamento com as 360 h ao vivo (R$),144000.0,=B3*B6
+SHEET_CH,Leitura orientada!B14,Economia do cenário (R$),7200.0,=B13-B12
+SHEET_CH,Leitura orientada!B15,Economia (%),0.05,=B14/B13
+SHEET_CH,Leitura orientada!A17,"Cenário aplicado em 09/12/2026: 12 aulas cortadas na coluna Aulas propostas da aba Disciplinas (2 em Constitucional, 2 em Administrativo e 1 em Tributário, Penal Parte Especial, Legislação Especial, Civil Parte Geral, Sucessões, Princípios Institucionais do MP, Empresarial e Tutelas/Execução). A atividade precisa constar do projeto pedagógico da faculdade parceira, com docente responsável, produção do aluno corrigida e devolvida, e registro no histórico. O custo da orientação não está distribuído por docente na aba Docentes.",,

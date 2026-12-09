@@ -1,0 +1,9 @@
+chave,data_referencia,valor,descricao,fonte_id,localizacao
+resultado_realizado_jan_set_2026,2026-09-30,-316351.69,Resultado realizado de janeiro a setembro de 2026 (após o início das turmas),REL_3TRI_2026,slide 7 e 9
+resultado_orcado_out_dez_2026,2026-12-31,-124738.24,Resultado orçado de outubro a dezembro de 2026,REL_3TRI_2026,slide 7 e 9
+resultado_total_2026_comparativo,2026-12-31,-441089.93,Total realizado + orçado no quadro Comparativo,REL_3TRI_2026,slide 9
+resultado_total_2026_quadro_mensal,2026-12-31,-441089.96,Total do quadro Resultado após o início das turmas,REL_3TRI_2026,slide 7
+proposta_orcamentaria_2026,2026-12-31,-437054.26,Proposta orçamentária (resultado previsto para 2026),REL_3TRI_2026,slide 9
+resultado_antes_turmas_2026,2026-12-31,-539506.91,"Resultado antes do início das turmas, total 2026",REL_3TRI_2026,slide 3
+ativo_gerencial_eda,2026-09-30,6982.11,Ativo gerencial da EDA,REL_3TRI_2026,slide 9
+emprestimo_amperj,2026-09-30,933000.0,Empréstimo AMPERJ (saldo informado junto ao ativo gerencial),REL_3TRI_2026,slide 9

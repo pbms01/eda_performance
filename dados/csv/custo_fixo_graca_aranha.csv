@@ -1,0 +1,97 @@
+fonte_id,celula,mes,mes_nome,rubrica,valor
+EDA_XLSX,Planilha3!B7,1,janeiro,Condomínio,5208.1
+EDA_XLSX,Planilha3!C7,2,fevereiro,Condomínio,5208.1
+EDA_XLSX,Planilha3!D7,3,março,Condomínio,5208.1
+EDA_XLSX,Planilha3!E7,4,abril,Condomínio,5208.1
+EDA_XLSX,Planilha3!F7,5,maio,Condomínio,5208.1
+EDA_XLSX,Planilha3!G7,6,junho,Condomínio,5208.1
+EDA_XLSX,Planilha3!H7,7,julho,Condomínio,5208.1
+EDA_XLSX,Planilha3!I7,8,agosto,Condomínio,5208.1
+EDA_XLSX,Planilha3!J7,9,setembro,Condomínio,5208.1
+EDA_XLSX,Planilha3!K7,10,outubro,Condomínio,5208.1
+EDA_XLSX,Planilha3!L7,11,novembro,Condomínio,5208.1
+EDA_XLSX,Planilha3!M7,12,dezembro,Condomínio,5208.1
+EDA_XLSX,Planilha3!B8,1,janeiro,Energia Elétrica,200.0
+EDA_XLSX,Planilha3!C8,2,fevereiro,Energia Elétrica,200.0
+EDA_XLSX,Planilha3!D8,3,março,Energia Elétrica,200.0
+EDA_XLSX,Planilha3!E8,4,abril,Energia Elétrica,200.0
+EDA_XLSX,Planilha3!F8,5,maio,Energia Elétrica,200.0
+EDA_XLSX,Planilha3!G8,6,junho,Energia Elétrica,250.0
+EDA_XLSX,Planilha3!H8,7,julho,Energia Elétrica,250.0
+EDA_XLSX,Planilha3!I8,8,agosto,Energia Elétrica,250.0
+EDA_XLSX,Planilha3!J8,9,setembro,Energia Elétrica,250.0
+EDA_XLSX,Planilha3!K8,10,outubro,Energia Elétrica,250.0
+EDA_XLSX,Planilha3!L8,11,novembro,Energia Elétrica,250.0
+EDA_XLSX,Planilha3!M8,12,dezembro,Energia Elétrica,250.0
+EDA_XLSX,Planilha3!B9,1,janeiro,Taxa de Incêndio,0.0
+EDA_XLSX,Planilha3!C9,2,fevereiro,Taxa de Incêndio,1553.76
+EDA_XLSX,Planilha3!D9,3,março,Taxa de Incêndio,0.0
+EDA_XLSX,Planilha3!E9,4,abril,Taxa de Incêndio,0.0
+EDA_XLSX,Planilha3!F9,5,maio,Taxa de Incêndio,0.0
+EDA_XLSX,Planilha3!G9,6,junho,Taxa de Incêndio,0.0
+EDA_XLSX,Planilha3!H9,7,julho,Taxa de Incêndio,0.0
+EDA_XLSX,Planilha3!I9,8,agosto,Taxa de Incêndio,0.0
+EDA_XLSX,Planilha3!J9,9,setembro,Taxa de Incêndio,0.0
+EDA_XLSX,Planilha3!K9,10,outubro,Taxa de Incêndio,0.0
+EDA_XLSX,Planilha3!L9,11,novembro,Taxa de Incêndio,0.0
+EDA_XLSX,Planilha3!M9,12,dezembro,Taxa de Incêndio,0.0
+EDA_XLSX,Planilha3!B10,1,janeiro,Taxa de Lixo,0.0
+EDA_XLSX,Planilha3!C10,2,fevereiro,Taxa de Lixo,4836.0
+EDA_XLSX,Planilha3!D10,3,março,Taxa de Lixo,0.0
+EDA_XLSX,Planilha3!E10,4,abril,Taxa de Lixo,0.0
+EDA_XLSX,Planilha3!F10,5,maio,Taxa de Lixo,0.0
+EDA_XLSX,Planilha3!G10,6,junho,Taxa de Lixo,0.0
+EDA_XLSX,Planilha3!H10,7,julho,Taxa de Lixo,0.0
+EDA_XLSX,Planilha3!I10,8,agosto,Taxa de Lixo,0.0
+EDA_XLSX,Planilha3!J10,9,setembro,Taxa de Lixo,0.0
+EDA_XLSX,Planilha3!K10,10,outubro,Taxa de Lixo,0.0
+EDA_XLSX,Planilha3!L10,11,novembro,Taxa de Lixo,0.0
+EDA_XLSX,Planilha3!M10,12,dezembro,Taxa de Lixo,0.0
+EDA_XLSX,Planilha3!B11,1,janeiro,Seguros,0.0
+EDA_XLSX,Planilha3!C11,2,fevereiro,Seguros,0.0
+EDA_XLSX,Planilha3!D11,3,março,Seguros,0.0
+EDA_XLSX,Planilha3!E11,4,abril,Seguros,0.0
+EDA_XLSX,Planilha3!F11,5,maio,Seguros,0.0
+EDA_XLSX,Planilha3!G11,6,junho,Seguros,0.0
+EDA_XLSX,Planilha3!H11,7,julho,Seguros,500.0
+EDA_XLSX,Planilha3!I11,8,agosto,Seguros,0.0
+EDA_XLSX,Planilha3!J11,9,setembro,Seguros,0.0
+EDA_XLSX,Planilha3!K11,10,outubro,Seguros,0.0
+EDA_XLSX,Planilha3!L11,11,novembro,Seguros,0.0
+EDA_XLSX,Planilha3!M11,12,dezembro,Seguros,0.0
+EDA_XLSX,Planilha3!B12,1,janeiro,Dedetização,0.0
+EDA_XLSX,Planilha3!C12,2,fevereiro,Dedetização,0.0
+EDA_XLSX,Planilha3!D12,3,março,Dedetização,400.0
+EDA_XLSX,Planilha3!E12,4,abril,Dedetização,400.0
+EDA_XLSX,Planilha3!F12,5,maio,Dedetização,400.0
+EDA_XLSX,Planilha3!G12,6,junho,Dedetização,0.0
+EDA_XLSX,Planilha3!H12,7,julho,Dedetização,0.0
+EDA_XLSX,Planilha3!I12,8,agosto,Dedetização,0.0
+EDA_XLSX,Planilha3!J12,9,setembro,Dedetização,0.0
+EDA_XLSX,Planilha3!K12,10,outubro,Dedetização,0.0
+EDA_XLSX,Planilha3!L12,11,novembro,Dedetização,0.0
+EDA_XLSX,Planilha3!M12,12,dezembro,Dedetização,0.0
+EDA_XLSX,Planilha3!B13,1,janeiro,Manutenção Instalações,200.0
+EDA_XLSX,Planilha3!C13,2,fevereiro,Manutenção Instalações,0.0
+EDA_XLSX,Planilha3!D13,3,março,Manutenção Instalações,200.0
+EDA_XLSX,Planilha3!E13,4,abril,Manutenção Instalações,0.0
+EDA_XLSX,Planilha3!F13,5,maio,Manutenção Instalações,200.0
+EDA_XLSX,Planilha3!G13,6,junho,Manutenção Instalações,0.0
+EDA_XLSX,Planilha3!H13,7,julho,Manutenção Instalações,200.0
+EDA_XLSX,Planilha3!I13,8,agosto,Manutenção Instalações,0.0
+EDA_XLSX,Planilha3!J13,9,setembro,Manutenção Instalações,200.0
+EDA_XLSX,Planilha3!K13,10,outubro,Manutenção Instalações,0.0
+EDA_XLSX,Planilha3!L13,11,novembro,Manutenção Instalações,200.0
+EDA_XLSX,Planilha3!M13,12,dezembro,Manutenção Instalações,0.0
+EDA_XLSX,Planilha3!B14,1,janeiro,Manutenção Predial,100.0
+EDA_XLSX,Planilha3!C14,2,fevereiro,Manutenção Predial,100.0
+EDA_XLSX,Planilha3!D14,3,março,Manutenção Predial,100.0
+EDA_XLSX,Planilha3!E14,4,abril,Manutenção Predial,100.0
+EDA_XLSX,Planilha3!F14,5,maio,Manutenção Predial,100.0
+EDA_XLSX,Planilha3!G14,6,junho,Manutenção Predial,100.0
+EDA_XLSX,Planilha3!H14,7,julho,Manutenção Predial,100.0
+EDA_XLSX,Planilha3!I14,8,agosto,Manutenção Predial,100.0
+EDA_XLSX,Planilha3!J14,9,setembro,Manutenção Predial,100.0
+EDA_XLSX,Planilha3!K14,10,outubro,Manutenção Predial,100.0
+EDA_XLSX,Planilha3!L14,11,novembro,Manutenção Predial,100.0
+EDA_XLSX,Planilha3!M14,12,dezembro,Manutenção Predial,100.0

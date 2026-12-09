@@ -1,0 +1,21 @@
+codigo,nome,tipo,alunos_declarados,turma_compilacao,componente,realizado_jan_set,orcado_out_dez,total
+EXE-2025-42,Exercícios - 42 alunos,exercicios,42,,receita,6471.4,,6471.4
+EXE-2025-42,Exercícios - 42 alunos,exercicios,42,,saldo,6471.4,,6471.4
+IMT-2026-38,Imersão Total AMPERJ - 38 alunos,imersao,38,,folha,32000.0,,32000.0
+IMT-2026-38,Imersão Total AMPERJ - 38 alunos,imersao,38,,impostos,2257.86,351.55,2609.41
+IMT-2026-38,Imersão Total AMPERJ - 38 alunos,imersao,38,,receita,34593.3,7031.26,41624.56
+IMT-2026-38,Imersão Total AMPERJ - 38 alunos,imersao,38,,saldo,335.44,6679.69,7015.13
+INT-2025-61,Turma Intensiva - 61 alunos,intensiva,61,,receita,14102.31,,14102.31
+INT-2025-61,Turma Intensiva - 61 alunos,intensiva,61,,saldo,14102.31,,14102.31
+SAB-2026,Sabatina Prova Oral,sabatina,,,folha,,12360.0,12360.0
+SAB-2026,Sabatina Prova Oral,sabatina,,,impostos,,196.71,196.71
+SAB-2026,Sabatina Prova Oral,sabatina,,,receita,,3934.23,3934.23
+SAB-2026,Sabatina Prova Oral,sabatina,,,saldo,,-8622.48,-8622.48
+TR-2025-142,Turma Regular - 142 alunos,regular,142,MP1.M.25,folha,30750.0,,30750.0
+TR-2025-142,Turma Regular - 142 alunos,regular,142,MP1.M.25,impostos,1162.72,,1162.72
+TR-2025-142,Turma Regular - 142 alunos,regular,142,MP1.M.25,receita,24228.39,,24228.39
+TR-2025-142,Turma Regular - 142 alunos,regular,142,MP1.M.25,saldo,-7684.33,,-7684.33
+TR-2026-66,Turma Regular - 66 alunos,regular,66,MP1.M.26,folha,75000.0,37625.0,112625.0
+TR-2026-66,Turma Regular - 66 alunos,regular,66,MP1.M.26,impostos,12034.9,3060.6,15095.5
+TR-2026-66,Turma Regular - 66 alunos,regular,66,MP1.M.26,receita,137334.33,61212.06,198546.39
+TR-2026-66,Turma Regular - 66 alunos,regular,66,MP1.M.26,saldo,50299.43,20526.46,70825.89

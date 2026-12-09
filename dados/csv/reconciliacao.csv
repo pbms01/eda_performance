@@ -1,0 +1,80 @@
+id,tema,descricao,valor_a,origem_a,valor_b,origem_b,diferenca,situacao
+1,transcricao,"Relatório 2026, soma anual das rubricas do grupo encargos contra o subtotal impresso",64859.52,soma relatorio_lancamento_mensal,64859.52,relatorio_total_informado,0.0,confere
+2,transcricao,"Relatório 2026, soma anual das rubricas do grupo pessoal_administrativo contra o subtotal impresso",288113.62,soma relatorio_lancamento_mensal,288113.62,relatorio_total_informado,0.0,confere
+3,transcricao,"Relatório 2026, soma anual das rubricas do grupo coordenacao contra o subtotal impresso",91506.36,soma relatorio_lancamento_mensal,91506.36,relatorio_total_informado,0.0,confere
+4,transcricao,"Relatório 2026, soma anual das rubricas do grupo custos_diretos contra o subtotal impresso",58424.04,soma relatorio_lancamento_mensal,58424.04,relatorio_total_informado,0.0,confere
+5,transcricao,"Relatório 2026, soma anual das rubricas do grupo ocupacao contra o subtotal impresso",81297.49,soma relatorio_lancamento_mensal,81297.49,relatorio_total_informado,0.0,confere
+6,transcricao,"Relatório 2026, soma anual das rubricas do grupo comunicacao contra o subtotal impresso",726.99,soma relatorio_lancamento_mensal,726.99,relatorio_total_informado,0.0,confere
+7,transcricao,"Relatório 2026, soma anual das rubricas do grupo servicos contra o subtotal impresso",34201.88,soma relatorio_lancamento_mensal,34201.88,relatorio_total_informado,0.0,confere
+8,transcricao,"Relatório 2026, soma anual das rubricas do grupo gastos_gerais contra o subtotal impresso",3543.23,soma relatorio_lancamento_mensal,3543.23,relatorio_total_informado,0.0,confere
+9,transcricao,"Relatório 2026, soma anual das rubricas do grupo instalacoes contra o subtotal impresso",2904.0,soma relatorio_lancamento_mensal,2904.0,relatorio_total_informado,0.0,confere
+10,transcricao,"Relatório 2026, soma de todas as despesas contra 'Despesas pessoal + Administrativo'",560717.61,soma das rubricas,560717.61,"slide 2, TOTAL - 2026",0.0,confere
+11,transcricao,Rubricas com total anual conferido sem diferença,29.0,contagem,29.0,rubricas com total impresso,0.0,confere
+12,transcricao,Turma Regular - 142 alunos: soma mensal de receita contra o total impresso,24228.39,relatorio_turma_mensal,24228.39,slide 4,0.0,confere
+13,transcricao,Turma Regular - 142 alunos: soma mensal de folha contra o total impresso,30750.0,relatorio_turma_mensal,30750.0,slide 4,0.0,confere
+14,transcricao,Turma Regular - 142 alunos: soma mensal de impostos contra o total impresso,1162.72,relatorio_turma_mensal,1162.72,slide 4,0.0,confere
+15,transcricao,Turma Regular - 142 alunos: soma mensal de saldo contra o total impresso,-7684.33,relatorio_turma_mensal,-7684.33,slide 4,0.0,confere
+16,transcricao,Turma Intensiva - 61 alunos: soma mensal de receita contra o total impresso,14102.31,relatorio_turma_mensal,14102.31,slide 4,0.0,confere
+17,transcricao,Turma Intensiva - 61 alunos: soma mensal de saldo contra o total impresso,14102.31,relatorio_turma_mensal,14102.31,slide 4,0.0,confere
+18,transcricao,Exercícios - 42 alunos: soma mensal de receita contra o total impresso,6471.4,relatorio_turma_mensal,6471.4,slide 5,0.0,confere
+19,transcricao,Exercícios - 42 alunos: soma mensal de saldo contra o total impresso,6471.4,relatorio_turma_mensal,6471.4,slide 5,0.0,confere
+20,transcricao,Turma Regular - 66 alunos: soma mensal de receita contra o total impresso,198546.39,relatorio_turma_mensal,198546.39,slide 5,0.0,confere
+21,transcricao,Turma Regular - 66 alunos: soma mensal de folha contra o total impresso,112625.0,relatorio_turma_mensal,112625.0,slide 5,0.0,confere
+22,transcricao,Turma Regular - 66 alunos: soma mensal de impostos contra o total impresso,15095.5,relatorio_turma_mensal,15095.5,slide 5,0.0,confere
+23,transcricao,Turma Regular - 66 alunos: soma mensal de saldo contra o total impresso,70825.89,relatorio_turma_mensal,70825.89,slide 5,0.0,confere
+24,transcricao,Imersão Total AMPERJ - 38 alunos: soma mensal de receita contra o total impresso,41624.56,relatorio_turma_mensal,41624.56,slide 6,0.0,confere
+25,transcricao,Imersão Total AMPERJ - 38 alunos: soma mensal de folha contra o total impresso,32000.0,relatorio_turma_mensal,32000.0,slide 6,0.0,confere
+26,transcricao,Imersão Total AMPERJ - 38 alunos: soma mensal de impostos contra o total impresso,2609.41,relatorio_turma_mensal,2609.42,slide 6,-0.01,arredondamento
+27,transcricao,Imersão Total AMPERJ - 38 alunos: soma mensal de saldo contra o total impresso,7015.13,relatorio_turma_mensal,7015.13,slide 6,0.0,confere
+28,transcricao,Sabatina Prova Oral: soma mensal de receita contra o total impresso,3934.23,relatorio_turma_mensal,3934.23,slide 6,0.0,confere
+29,transcricao,Sabatina Prova Oral: soma mensal de folha contra o total impresso,12360.0,relatorio_turma_mensal,12360.0,slide 6,0.0,confere
+30,transcricao,Sabatina Prova Oral: soma mensal de impostos contra o total impresso,196.71,relatorio_turma_mensal,196.71,slide 6,0.0,confere
+31,transcricao,Sabatina Prova Oral: soma mensal de saldo contra o total impresso,-8622.48,relatorio_turma_mensal,-8622.48,slide 6,0.0,confere
+32,transcricao,"Resultado após o início das turmas, mês 1: antes + saldos + gravadas",-26323.64,calculado,-26323.64,slide 7,0.0,confere
+33,transcricao,"Resultado após o início das turmas, mês 2: antes + saldos + gravadas",-27899.8,calculado,-27899.8,slide 7,0.0,confere
+34,transcricao,"Resultado após o início das turmas, mês 3: antes + saldos + gravadas",-26934.99,calculado,-26934.99,slide 7,0.0,confere
+35,transcricao,"Resultado após o início das turmas, mês 4: antes + saldos + gravadas",-36389.86,calculado,-36389.86,slide 7,0.0,confere
+36,transcricao,"Resultado após o início das turmas, mês 5: antes + saldos + gravadas",-46722.83,calculado,-46722.83,slide 7,0.0,confere
+37,transcricao,"Resultado após o início das turmas, mês 6: antes + saldos + gravadas",-42951.29,calculado,-42951.29,slide 7,0.0,confere
+38,transcricao,"Resultado após o início das turmas, mês 7: antes + saldos + gravadas",-43563.75,calculado,-43563.75,slide 7,0.0,confere
+39,transcricao,"Resultado após o início das turmas, mês 8: antes + saldos + gravadas",-38013.5,calculado,-38013.5,slide 7,0.0,confere
+40,transcricao,"Resultado após o início das turmas, mês 9: antes + saldos + gravadas",-27552.03,calculado,-27552.03,slide 7,0.0,confere
+41,transcricao,"Resultado após o início das turmas, mês 10: antes + saldos + gravadas",-45379.54,calculado,-45379.54,slide 7,0.0,confere
+42,transcricao,"Resultado após o início das turmas, mês 11: antes + saldos + gravadas",-35913.76,calculado,-35913.76,slide 7,0.0,confere
+43,transcricao,"Resultado após o início das turmas, mês 12: antes + saldos + gravadas",-43444.97,calculado,-43444.98,slide 7,0.01,arredondamento
+44,relatorio_interno,Total 2026 do quadro mensal contra soma dos meses,-441089.96,"slide 7, total",-441089.97,soma dos 12 meses,0.01,arredondamento
+45,relatorio_interno,Total 2026 do quadro mensal contra o quadro Comparativo,-441089.96,slide 7,-441089.93,slide 9,-0.03,arredondamento
+46,relatorio_interno,Realizado jan a set: soma dos meses contra valor impresso,-316351.69,soma,-316351.69,slides 7 e 9,0.0,confere
+47,relatorio_interno,Orçado out a dez: soma dos meses contra valor impresso,-124738.28,soma,-124738.24,slides 7 e 9,-0.04,arredondamento
+48,relatorio_interno,"Despesa de administração 2026, mês 1: slide 8 contra slide 2",36337.0,slide 8 (inteiro),36336.96,slide 2,0.04,arredondamento
+49,relatorio_interno,"Despesa de administração 2026, mês 2: slide 8 contra slide 2",46737.0,slide 8 (inteiro),46737.07,slide 2,-0.07,arredondamento
+50,relatorio_interno,"Despesa de administração 2026, mês 3: slide 8 contra slide 2",55573.0,slide 8 (inteiro),55573.25,slide 2,-0.25,arredondamento
+51,relatorio_interno,"Despesa de administração 2026, mês 4: slide 8 contra slide 2",53624.0,slide 8 (inteiro),53623.96,slide 2,0.04,arredondamento
+52,relatorio_interno,"Despesa de administração 2026, mês 5: slide 8 contra slide 2",50040.0,slide 8 (inteiro),50040.16,slide 2,-0.16,arredondamento
+53,relatorio_interno,"Despesa de administração 2026, mês 6: slide 8 contra slide 2",42738.0,slide 8 (inteiro),42738.36,slide 2,-0.36,arredondamento
+54,relatorio_interno,"Despesa de administração 2026, mês 7: slide 8 contra slide 2",46567.0,slide 8 (inteiro),43165.49,slide 2,3401.51,diverge
+55,relatorio_interno,"Despesa de administração 2026, mês 8: slide 8 contra slide 2",41724.0,slide 8 (inteiro),47827.11,slide 2,-6103.11,diverge
+56,relatorio_interno,"Despesa de administração 2026, mês 9: slide 8 contra slide 2",41024.0,slide 8 (inteiro),41353.31,slide 2,-329.31,diverge
+57,relatorio_interno,"Despesa de administração 2026, mês 10: slide 8 contra slide 2",43869.0,slide 8 (inteiro),43868.7,slide 2,0.3,arredondamento
+58,relatorio_interno,"Despesa de administração 2026, mês 11: slide 8 contra slide 2",46024.0,slide 8 (inteiro),46024.1,slide 2,-0.1,arredondamento
+59,relatorio_interno,"Despesa de administração 2026, mês 12: slide 8 contra slide 2",53429.0,slide 8 (inteiro),53429.14,slide 2,-0.14,arredondamento
+60,relatorio_interno,"Despesa de administração 2026, total: slide 8 contra slide 2",557687.0,slide 8,560717.61,slide 2,-3030.61,diverge
+61,relatorio_interno,"Despesa de administração 2025, total impresso contra soma dos meses",494792.0,slide 8,494791.0,soma,1.0,arredondamento
+62,entre_fontes,Administrativo 2026: Eda.xlsx G42 contra pessoal administrativo + encargos do relatório,288113.62,Eda.xlsx G42,288113.62,relatório slide 2,0.0,confere
+63,entre_fontes,Coordenação 2026: Eda.xlsx G43 contra relatório,91506.36,Eda.xlsx G43,91506.36,relatório slide 2,0.0,confere
+64,entre_fontes,Custos diretos 2026: Eda.xlsx G44 contra custos diretos + serviços + gastos gerais + comunicação do relatório,96956.14,Eda.xlsx G44,96896.14,relatório slides 2 e 3,60.0,diverge
+65,entre_fontes,"Ocupação 2026 (condomínio, energia, taxas): fora do custo da Eda.xlsx",0.0,Eda.xlsx G42:G44,81297.49,relatório slide 3,-81297.49,diverge
+66,entre_fontes,Receita 2026 da Eda.xlsx G47 contra receitas gerais + saldos líquidos das turmas + aulas gravadas do relatório,119627.65,Eda.xlsx G47,119627.65,"relatório slides 2, 4 a 7",0.0,confere
+67,entre_fontes,Resultado 2026: Eda.xlsx G52 contra relatório (total realizado + orçado),-356948.47,Eda.xlsx G52,-441089.93,relatório slide 9,84141.46,diverge
+68,entre_fontes,Resultado 2026: Eda_Dashboard G38 (estimado) contra relatório,-438245.96,Eda_Dashboard G38,-441089.93,relatório slide 9,2843.97,diverge
+69,entre_fontes,Resultado 2026: proposta orçamentária contra total realizado + orçado,-437054.26,relatório slide 9,-441089.93,relatório slide 9,4035.67,diverge
+70,entre_fontes,Custo fixo da sede: orçamento anual da Eda.xlsx (M18) contra ocupação 2026 do relatório,75736.96,Eda.xlsx M18,81297.49,relatório slide 3,-5560.53,diverge
+71,entre_fontes,Folha docente e impostos das turmas em 2026 (relatório) contra o que a Eda.xlsx põe no custo de 2026,206799.34,relatorio_turma_mensal,0.0,Eda.xlsx G42:G44 (sem docente),206799.34,diverge
+72,entre_fontes,Alunos MP1.M.25: linhas da base de vendas contra alunos declarados no relatório (TR-2025-142),126.0,Compilacao_Vendas BASE,142.0,relatório,-16.0,diverge
+73,entre_fontes,Alunos MP1.M.26: linhas da base de vendas contra alunos declarados no relatório (TR-2026-66),61.0,Compilacao_Vendas BASE,66.0,relatório,-5.0,diverge
+74,entre_fontes,"Turma MP1.M.26: venda contratada (competência) contra receita de caixa em 2026 no relatório (mar a dez, out a dez orçado)",225741.57,Compilacao_Vendas,198546.39,relatório slide 5,27195.18,diverge
+75,relatorio_interno,Receita provisionada de abril (slide 2) igual à receita de abril de Exercícios (slide 5),676.75,slide 2,676.75,slide 5,0.0,confere
+76,entre_fontes,Custo docente atual da turma regular (Sheet: 612 h a R$ 370) contra folha da TR-2026-66 em 2026 no relatório (abr a dez),226440.0,Sheet Disciplinas!B3,112625.0,relatório slide 5,113815.0,diverge
+77,analise,"Resultado 2027 com corte de R$ 88 mil (memória do projeto: +R$ 67,0 mil)",66964.46,resultado_competencia,67000.0,"memória do projeto (charts.py), +R$ 67,0 mil arredondado",-35.54,arredondamento
+78,analise,"Resultado 2027 com adequação de carga horária (memória do projeto: +R$ 61,4 mil)",61404.46,resultado_competencia,61400.0,"memória do projeto, arredondado",4.46,arredondamento
+79,analise,"Resultado 2027 com leitura orientada (memória do projeto: +R$ 68,6 mil)",68604.46,resultado_competencia,68600.0,"memória do projeto, arredondado",4.46,arredondamento

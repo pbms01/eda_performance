@@ -1,0 +1,29 @@
+fonte_id,localizacao,disciplina,docente,aulas_atuais,aulas_propostas,ch_atual,ch_proposta,diretriz
+SHEET_CH,Disciplinas!A13:H13,Direito Constitucional,Bruno Pinheiro,16,6,48.0,18.0,Proporcional
+SHEET_CH,Disciplinas!A14:H14,Direito Administrativo,Luiz Oliveira,16,6,48.0,18.0,Proporcional
+SHEET_CH,Disciplinas!A15:H15,Direito Tributário,Irapuã Beltrão,8,3,24.0,9.0,Proporcional
+SHEET_CH,Disciplinas!A16:H16,Direito Financeiro,Irapuã Beltrão,4,2,12.0,6.0,Proporcional
+SHEET_CH,Disciplinas!A17:H17,Direito Penal - Parte Geral,Cláudia Barros Portocarrero,13,14,39.0,42.0,Mais horas
+SHEET_CH,Disciplinas!A18:H18,Direito Penal - Parte Especial,Ricardo Martins,10,4,30.0,12.0,Proporcional
+SHEET_CH,Disciplinas!A19:H19,Direito Penal - Legislação Especial,José Maria Panoeiro,7,3,21.0,9.0,Proporcional
+SHEET_CH,Disciplinas!A20:H20,Infância e Juventude - Infracional,Carina Flaks,2,3,6.0,9.0,Mais horas
+SHEET_CH,Disciplinas!A21:H21,Infância e Juventude - Não infracional,Carina Flaks,2,2,6.0,6.0,Mais horas
+SHEET_CH,Disciplinas!A22:H22,Direito Civil - Parte Geral,Fabrício Carvalho,9,4,27.0,12.0,Proporcional
+SHEET_CH,Disciplinas!A23:H23,Direito Civil - Obrigações,Fabrício Carvalho,5,2,15.0,6.0,Proporcional
+SHEET_CH,Disciplinas!A24:H24,Direito Civil - Contratos,Fabrício Carvalho,5,2,15.0,6.0,Proporcional
+SHEET_CH,Disciplinas!A25:H25,Direito Civil - Reais,Sandro Gaspar,6,3,18.0,9.0,Proporcional
+SHEET_CH,Disciplinas!A26:H26,Direito Civil - Família,João Moutinho,7,3,21.0,9.0,Menos horas
+SHEET_CH,Disciplinas!A27:H27,Direito Civil - Sucessões,Sandro Gaspar,7,3,21.0,9.0,Proporcional
+SHEET_CH,Disciplinas!A28:H28,Responsabilidade Civil,Rafael Mendonça,3,2,9.0,6.0,Proporcional
+SHEET_CH,Disciplinas!A29:H29,Direito do Consumidor,Renato Porto,3,2,9.0,6.0,Proporcional
+SHEET_CH,Disciplinas!A30:H30,Direito Eleitoral,Gustavo Leme,6,3,18.0,9.0,Proporcional
+SHEET_CH,Disciplinas!A31:H31,Direito Processual Penal,Elisa Pittaro,20,8,60.0,24.0,Menos horas
+SHEET_CH,Disciplinas!A32:H32,Tutela Coletiva,Marcela Amaral,5,3,15.0,9.0,Proporcional
+SHEET_CH,Disciplinas!A33:H33,Improbidade Administrativa,Valter Shuenquener,2,1,6.0,3.0,Proporcional
+SHEET_CH,Disciplinas!A34:H34,Princípios Institucionais do MP,Cláudio Tenório,8,3,24.0,9.0,Proporcional
+SHEET_CH,Disciplinas!A35:H35,Direito Ambiental,Renata Chamma,3,2,9.0,6.0,Proporcional
+SHEET_CH,Disciplinas!A36:H36,Direito Empresarial,Cláudio Calo,13,5,39.0,15.0,Proporcional
+SHEET_CH,Disciplinas!A37:H37,Processual Civil - Parte Geral,Sylvia Drummond,7,8,21.0,24.0,Mais horas
+SHEET_CH,Disciplinas!A38:H38,Processual Civil - Processo de Conhecimento,José Antônio Ocampo,5,3,15.0,9.0,Proporcional
+SHEET_CH,Disciplinas!A39:H39,"Processual Civil - Tutelas, Execução e Proc. Especiais",Guilherme Hartmann,7,3,21.0,9.0,Proporcional
+SHEET_CH,Disciplinas!A40:H40,Processual Civil - Recursos,Sylvia Drummond,5,5,15.0,15.0,Mais horas

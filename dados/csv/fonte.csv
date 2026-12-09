@@ -1,0 +1,8 @@
+fonte_id,arquivo,tipo,descricao,data_referencia,sha256
+EDA_XLSX,Eda.xlsx,planilha,"Planilha financeira da EDA, aba Planilha3: custo fixo Graça Aranha, custos adicionais e evolução 2021 a 2026 (receita de caixa).",,8ee2169719420371a0686ae43d5f524ed78138eb7ea31766711efa43efd98ef8
+EDA_DASH,Eda_Dashboard.xlsx,planilha,"Mesmos dados da Eda.xlsx em aba Dados, com resultado 2026 digitado como estimado para fechamento.",,a97b564e942d4672d1f381f3b2ce5f8bebd17265a2afea688c345ed6207e7c62
+VENDAS,Compilacao_Vendas_2022_2026.xlsx,planilha,"Base de matrículas das turmas regulares MP1.M.22 a MP1.M.26 (aba BASE), com valor pago, desconto e valor de tabela.",,a344507a7980ec63a6251f536ecab8e94c0966ba6159119f87ffc902139dc7d3
+REL_3TRI_2026,2026_EDA terceiro-trimestre.pptx,relatorio,"Relatório do 3º trimestre de 2026 da EDA/AMPERJ. Tabelas em imagem, transcritas manualmente (scripts/transcricao_pptx_3tri_2026.py); imagens em fontes/relatorio_3tri_2026/.",2026-09-30,e129d4f786873988b9b6c065841f22a876a24c7e88f37dc815082a12b6bfc1d7
+SHEET_CH,Claude Sheet: Turma Regular MP 2026 Manhã - Rebalanceamento da carga horária (rev. 8),planilha_online,"Grade por disciplina e docente, premissas do rebalanceamento e cenário de leitura orientada. Cópia das células em fontes/sheet_rebalanceamento_rev8.json.",2026-12-09,c60469789747806c30641729081ac5ccddd3a7c731e4b6af739021a2c3dbd95a
+ANALISE_COMP,eda-competencia/charts.py,analise,Análise por competência já adotada no projeto (gráficos de 09/12/2026): receita = venda da turma regular no ano da turma; custos da Eda.xlsx sem imobilizado.,2026-12-09,
+DERIVADO,scripts/build_db.py,derivado,Valores calculados por este script a partir das demais fontes.,,
